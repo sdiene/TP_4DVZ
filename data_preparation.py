@@ -11,7 +11,7 @@ def clean_text_artifacts(text):
 
 def main():
     print("--- Étape 1 : Chargement des données ---")
-    df = pd.read_csv("inaug_speeches.csv", index_col=0)
+    df = pd.read_csv("inaug_speeches.csv", index_col=0, encoding='latin1')
     
     print(f"Nombre de discours chargés : {len(df)}")
     print("Colonnes disponibles :", df.columns.tolist())

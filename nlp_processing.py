@@ -10,7 +10,7 @@ def process_discourse(text):
     tokens_valides = []
     for token in doc:
         if not token.is_stop and not token.is_punct and not token.is_space:
-            tokens_valides.append(token.lemma__.lower())
+            tokens_valides.append(token.lemma_.lower())
     entities = [ent.text for ent in doc.ents if ent.label_ in ['GPE', 'ORG', 'PERSON']]
     
     return " ".join(tokens_valides), " ".join(entities)
